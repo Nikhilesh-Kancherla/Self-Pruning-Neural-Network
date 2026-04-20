@@ -33,9 +33,9 @@ The architecture allows us to massively adjust the **Sparsity Penalty Multiplier
 
 | Sparsity Penalty (λ) | CIFAR-10 Test Accuracy | Sparsity Achieved (%) | 
 |----------------------|------------------------|-----------------------|
-| 0.01                 | 52.62%                 | 2.34%                 |
-| 0.1                  | 53.39%                 | 4.39%                 |
-| 1.0                  | 52.76%                 | 5.77%                 |
+| 1.0                  | 51.78%                 | 59.20%                |
+| 5.0                  | 51.53%                 | 92.58%                |
+| 10.0                 | 50.77%                 | 96.77%                |
 
 *(Using hyper-aggressive configurations like `λ=10.0` combined with negative initialization `mean=-2.0`, the testing achieved up to **96.7% Sparsity** while maintaining **~51% Accuracy**!)*
 
